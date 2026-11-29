@@ -1,14 +1,18 @@
 # FrameShift Command
 
-**Current stable: v1.0.0** — a Windows and Linux desktop companion for Elite Dangerous: Odyssey.
+**Current stable: v1.0.1** — a Windows and Linux desktop companion for Elite Dangerous: Odyssey.
 
-[Download Windows x64 installer](https://github.com/Domo1702/frameshift-command-releases/releases/download/v1.0.0/FrameShift.Command_1.0.0_x64-setup.exe) · [Release notes and signatures](https://github.com/Domo1702/frameshift-command-releases/releases/tag/v1.0.0)
+[Download Windows x64 installer](https://github.com/Domo1702/frameshift-command-releases/releases/download/v1.0.1/FrameShift.Command_1.0.1_x64-setup.exe) · [Release notes and signatures](https://github.com/Domo1702/frameshift-command-releases/releases/tag/v1.0.1)
 
 Existing updater-enabled Windows installations can use **Update now** when the update banner appears. On Windows, manual checks are under **Settings → Data & Updates → Application Updates**. Close FrameShift before running the manual installer. Microsoft WebView2 is required and can be downloaded by the installer. Node.js, Python and a separate server are not needed.
 
 ## Linux downloads
 
 The release assets include x86_64 Debian, RPM and AppImage packages. Linux supports journal discovery for Elite Dangerous running under Steam and Proton. Linux package updates are installed using a newer package. Voice announcements and game overlays have platform-specific limitations.
+
+## New in v1.0.1
+
+- Coordinates Spansh requests across system, market and navigation searches, with shared pacing and automatic backoff.
 
 ## New in v1.0.0
 
