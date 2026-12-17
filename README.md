@@ -1,69 +1,94 @@
-# FrameShift Command
+# FrameShift Command 2.0
 
-**Current stable: v1.0.1** — a Windows and Linux desktop companion for Elite Dangerous: Odyssey.
+**Your local-first cockpit companion for Elite Dangerous: Odyssey.**
 
-[Download Windows x64 installer](https://github.com/Domo1702/frameshift-command-releases/releases/download/v1.0.1/FrameShift.Command_1.0.1_x64-setup.exe) · [Release notes and signatures](https://github.com/Domo1702/frameshift-command-releases/releases/tag/v1.0.1)
+FrameShift Command turns your read-only game journals into a live command dashboard, with exploration, mining, combat, engineering, navigation, fleet and Powerplay tools. It runs locally on Windows and Linux, with optional community intelligence and Elite Intel voice integration.
 
-Existing updater-enabled Windows installations can use **Update now** when the update banner appears. On Windows, manual checks are under **Settings → Data & Updates → Application Updates**. Close FrameShift before running the manual installer. Microsoft WebView2 is required and can be downloaded by the installer. Node.js, Python and a separate server are not needed.
+[![Release](https://img.shields.io/github/v/release/Domo1702/frameshift-command-releases?label=Release)](https://github.com/Domo1702/frameshift-command-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Domo1702/frameshift-command-releases/total?label=Downloads)](https://github.com/Domo1702/frameshift-command-releases/releases)
 
-## Linux downloads
+## Download v2.0.0
 
-The release assets include x86_64 Debian, RPM and AppImage packages. Linux supports journal discovery for Elite Dangerous running under Steam and Proton. Linux package updates are installed using a newer package. Voice announcements and game overlays have platform-specific limitations.
+All packages below are for x64 / x86_64 PCs.
 
-## New in v1.0.1
+| Platform | Package | Download |
+| --- | --- | --- |
+| Windows 10/11 | NSIS setup | [Windows x64 EXE](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command_2.0.0_x64-setup.exe) |
+| Debian, Ubuntu and compatible distributions | DEB | [Linux DEB](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command_2.0.0_amd64.deb) |
+| Fedora and compatible RPM distributions | RPM | [Linux RPM](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command-2.0.0-1.x86_64.rpm) |
+| Other compatible Linux distributions | AppImage | [Linux AppImage](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command_2.0.0_amd64.AppImage) |
 
-- Coordinates Spansh requests across system, market and navigation searches, with shared pacing and automatic backoff.
+[Release notes and all assets](https://github.com/Domo1702/frameshift-command-releases/releases/tag/v2.0.0) · [Previous releases](https://github.com/Domo1702/frameshift-command-releases/releases)
 
-## New in v1.0.0
+## What's new in 2.0
 
-- Adds Linux distribution and Linux-specific Steam and Proton journal discovery.
-- Retains the Elite Intel integration and Windows updater.
+- **Multilingual cockpit:** switch interface language at runtime, with localized game terminology, search, notifications and overlay captions.
+- **Supertonic 3 voices:** local multilingual speech with separate interface and speech language choices. Install the verified voice runtime and model through Voice library; subsequent use can be offline.
+- **Tactical HUD:** dedicated native cockpit overlays and supported optional VR integration, with navigation, combat, mining and exobiology information. Availability and display behavior depend on the platform and runtime.
+- **Expanded Elite Intel integration:** open FrameShift pages, ask about routes, builds, engineering, engineers, Powerplay targets and HGE, and access Tactical HUD controls using a compatible Elite Intel version.
+- **Journal and workspace improvements:** improvements to journal processing, localized search and existing operational workspaces.
 
-## New in v0.12.4
+## Your command centre
 
-- Closing the main window now exits FrameShift and its overlay windows.
-- Elite Intel can open named tabs in Materials, Commodities, Engineering, Ships & Builds, Explorer and Fleet Carrier.
-- The optional Windows connection uses a compatible local Elite Intel build. The tested Elite Intel Integration Preview accepts FrameShift's packaged WebView connection.
+| Workspace | What it provides |
+| --- | --- |
+| Dashboard | Commander, ship, current system and station data, contextual information and discovery alerts |
+| Navigation | Spansh route imports, saved routes, progress tracking and next-system copying |
+| Exploration & Exobiology | Scan findings, sample tracking, surface tools, EDSM coverage and conditional earnings estimates |
+| Mining & Commodities | Live prospector and refinement data, resource and market search, cargo-aware trade tools |
+| Combat | Recorded target, ship and shield status, bounties, sessions and history |
+| Materials & Engineering | Inventory, shortages, trade planning, engineer unlock and progression guidance |
+| Ships & Builds | Fleet and loadouts, engineering drafts, stored modules, saved builds and comparison |
+| System Search & HGE | System, station and outfitting search, faction-condition candidates and evidence labels |
+| Fleet Carrier | Recorded carrier status, services, tritium, capacity, jump history and countdown overlay |
+| Powerplay | Pledge, rank, merits, activity, targets and optional community intelligence |
+| Missions | Mission tracking, status and destination planning |
 
-## New in v0.12.3
+## Languages
 
-- Settings uses seven categories and opens one section at a time. Notification delivery, discovery alerts and game overlay controls have separate sections.
-- **Settings → Integrations → Elite Intel** offers an optional local connection for opening FrameShift pages. It starts off and requires the companion's page-control extension.
-- **Settings → Data & Updates** groups application updates, backups, diagnostics and build information.
+| Language | Interface and speech |
+| --- | --- |
+| English | English |
+| Deutsch | German |
+| Français | French |
+| Español | Spanish |
+| Русский | Russian |
+| Português (Brasil) | Brazilian Portuguese |
 
-## New in v0.12.2
+Choose your language in **Settings → Language & Voice**. Translations are available in all builds; native-speaker review remains pending for the five translated languages. Please report wording issues.
 
-- Compact 88-pixel material cards across Raw, Manufactured, Encoded, Guardian and Thargoid rows. Grade above the icon, material name and owned/maximum count stay visible; card progress bars are removed. Existing tabs, filters, family headings, favorites and details are retained.
-- Correct material bundle overflow: when 199 of 200 slots are occupied, a three-unit pickup accepts one. Later crafting, trades and rewards use the corrected inventory.
-- One-time retained-journal inventory repair corrects saved over-counts and subsequent consumption. Full journal snapshots remain authoritative; unverified special-material limits remain unknown. Other Commander state, layouts, consent and journal offsets are preserved.
+## Elite Intel integration
 
-## Included
+FrameShift can optionally connect to a compatible Elite Intel 2.0 build over a local connection.
 
-- Fleet Carrier overview/services/history and its independent desktop jump overlay; optional offline Windows voices and 28 Kokoro English voices with saved category assignments.
-- Commander/Ship, Current System and Station dashboard panels; contextual search and live material-storage feedback.
-- Compact material cards with grades and clear owned/maximum counts, separate Guardian/Thargoid rows, filters, watchlists, trade planning and engineer progression/unlock guidance.
-- Recorded fleet/loadouts, stored modules, fitting and engineering drafts, saved-build comparison, import/export and bundled artwork.
-- System/station and Outfitting search, mission panels, HGE candidates with evidence and Copy, asteroid/planetary mining, cargo-aware commodity markets and trade planning. Commodities supports All / Rare / Standard searches with 142 rare goods; reported stock is not guaranteed.
-- Compact Explorer overview, routes, grouped Exobiology findings, sampling, surface trackers, unsold Cartographic/Exobiology estimates and history. Known / New / Unknown route labels distinguish community coverage from personal scan evidence. Multi-digit route numbers and Copy remain readable.
-- Audited Odyssey species conditions and optional separately consented Canonn reports. Missing required context withholds automatic species naming. Inferred species and personal identifications remain distinct.
-- Powerplay journal pledge/rank/merits/activity, pledged-power portraits, targets/notes and optional consented community intelligence.
+1. Start Elite Intel.
+2. In FrameShift, open **Settings → Integrations → Elite Intel**.
+3. Enable the connection and confirm the status is **Connected**.
+4. Use the supported voice tools for FrameShift pages, routes, engineering, builds, HGE, Powerplay and Tactical HUD.
 
-Responsive layouts support landscape and portrait windows, including 1080×960 half-screen use. Commander switching, Live/Legacy profiles, replay isolation, preferences and renderer recovery are retained.
+When the connection is ready, Elite Intel voices FrameShift announcements by default, avoiding overlapping speech. Otherwise, FrameShift can use its own Supertonic voice. The integration starts disabled and can be disconnected at any time.
 
-## Data, overlays and updates
+## Installation and updates
 
-Journals remain read-only. Existing production Commander data, builds, layouts and provider consent are retained during updates. External providers are opt-in. Preview uses its own identity and data directory; its data is not copied into production.
+**Windows:** Close FrameShift, back up your existing production profile, and run the NSIS installer. Microsoft Edge WebView2 is required; the installer can download it if necessary. Existing updater-enabled Windows installations can check **Settings → Data & Updates → Application Updates**. Windows updater artifacts are signed with the original application key; Windows Authenticode signing is not configured.
 
-The carrier countdown continues from its saved timestamp while FrameShift runs, even without new journal updates. Closing FrameShift removes the overlay; reopening restores the schedule. Expiry displays **Awaiting confirmation**, not a guaranteed completed jump. Cancellation, rescheduling, arrival and service changes require fresh recorded information. Services are last recorded, not remotely live. No game-control actions are added.
+**Linux:** Install the matching DEB or RPM using your distribution's package manager, or make the AppImage executable and launch it. WebKitGTK 4.1, GTK 3 and applicable graphics libraries are required. Linux updates are manual. Compatibility depends on your distribution, dependencies, display server and compositor.
 
-Predictions do not guarantee signals, organisms, drops or sale proceeds. Cartographic figures are base estimates; Exobiology first-logged bonus totals remain conditional. Community coverage does not prove a system has or has not been fully explored. Source age and unknown conditions remain visible.
+**First launch:** Select your Commander and connect your Elite Dangerous journal through **Settings → Journal Connection**. Windows normally uses `%USERPROFILE%\Saved Games\Frontier Developments\Elite Dangerous`. Linux can discover Steam/Proton journals; if necessary, select the journal folder manually in the Proton prefix. Node.js, Python and a separate server are not required.
 
-Game overlays target windowed/borderless mode. Game-closed carrier display/countdown passed packaged checks. Actual-game exclusive fullscreen and physical overlay dragging/passthrough retain manual acceptance limits. App-only discovery notifications are the default. Carrier desktop-overlay visibility is independent of game focus.
+## Privacy and platform notes
 
-The combined release is verified with frontend/backend tests, responsive browser checks, packaged synthetic journal acceptance, production upgrade checks and original-key signed updater verification. Actual gameplay, physical monitor/DPI and audible audio acceptance remain manual.
+- The game journal is read-only. Local tracking uses a local database; external providers and AI lookups are opt-in.
+- Predictions are not guaranteed outcomes. Community discovery coverage, source age, inferred species and conditional earnings are distinguished from recorded game evidence.
+- Production and Preview use separate application identities and data. Do not copy a Preview database into production. Back up your production profile before upgrading or downgrading.
+- The production packages passed automated checks, extraction and bundled HUD/resource verification. Physical gameplay, VR runtime compatibility, Linux audio/display behavior and end-to-end production upgrade acceptance should not be inferred from package build success.
 
-This public repository contains stable installers, detached updater signatures and `latest.json`; application source remains private. Downloads require no GitHub account. The updater verifies artifacts against the original application signing key before installation. Windows Authenticode signing is not configured. No installer is executed automatically during release validation.
+## Support and release integrity
 
-Before downgrading, export a private SQLite backup and preserve the production data and WebView preferences. Close FrameShift before changing versions. Never replace production data with a Preview database.
+Report reproducible issues with the app version, platform and relevant non-sensitive diagnostic information. Avoid posting private journals, API keys or personal data.
 
-Elite Dangerous and associated game assets belong to Frontier Developments. FrameShift Command is an independent companion application; bundled AI artwork is illustrative.
+[GitHub releases](https://github.com/Domo1702/frameshift-command-releases/releases) · [Issues](https://github.com/Domo1702/frameshift-command-releases/issues)
+
+Release assets include installers, the Windows detached updater signature, update metadata and SHA-256 checksum lists. This distribution repository is intended for public downloads and documentation.
+
+FrameShift Command is an independent community companion. Elite Dangerous and associated game assets belong to Frontier Developments. Bundled illustrative artwork does not establish a ship's live paint job or fitted weapons.
