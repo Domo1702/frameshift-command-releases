@@ -4,21 +4,23 @@
 
 FrameShift Command turns your read-only game journals into a live command dashboard, with exploration, mining, combat, engineering, navigation, fleet and Powerplay tools. It runs locally on Windows and Linux, with optional community intelligence and Elite Intel voice integration.
 
-[![Release](https://img.shields.io/github/v/release/Domo1702/frameshift-command-releases?label=Release)](https://github.com/Domo1702/frameshift-command-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Domo1702/frameshift-command-releases/total?label=Downloads)](https://github.com/Domo1702/frameshift-command-releases/releases)
+[![Release](https://img.shields.io/github/v/release/Domo1702/frameshift-command?label=Release)](https://github.com/Domo1702/frameshift-command/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Domo1702/frameshift-command-releases/total?label=Downloads)](https://github.com/Domo1702/frameshift-command/releases)
 
-## Download v2.0.0
+> **Migration notice:** This is the compatibility archive for existing 2.0.0 Windows installations. The signed 2.0.1 updater bridge remains here so those installations can update. Current downloads and all future stable releases are published in [Domo1702/frameshift-command](https://github.com/Domo1702/frameshift-command).
+
+## Download v2.0.1
 
 All packages below are for x64 / x86_64 PCs.
 
 | Platform | Package | Download |
 | --- | --- | --- |
-| Windows 10/11 | NSIS setup | [Windows x64 EXE](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command_2.0.0_x64-setup.exe) |
-| Debian, Ubuntu and compatible distributions | DEB | [Linux DEB](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command_2.0.0_amd64.deb) |
-| Fedora and compatible RPM distributions | RPM | [Linux RPM](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command-2.0.0-1.x86_64.rpm) |
-| Other compatible Linux distributions | AppImage | [Linux AppImage](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.0/FrameShift.Command_2.0.0_amd64.AppImage) |
+| Windows 10/11 | NSIS setup | [Windows x64 EXE](https://github.com/Domo1702/frameshift-command-releases/releases/download/v2.0.1/FrameShift.Command_2.0.1_x64-setup.exe) |
+| Debian, Ubuntu and compatible distributions | DEB | [Linux DEB](https://github.com/Domo1702/frameshift-command/releases/download/v2.0.1/FrameShift%20Command_2.0.1_amd64.deb) |
+| Fedora and compatible RPM distributions | RPM | [Linux RPM](https://github.com/Domo1702/frameshift-command/releases/download/v2.0.1/FrameShift.Command-2.0.1-1.x86_64.rpm) |
+| Other compatible Linux distributions | AppImage | [Linux AppImage](https://github.com/Domo1702/frameshift-command/releases/download/v2.0.1/FrameShift%20Command_2.0.1_amd64.AppImage) |
 
-[Release notes and all assets](https://github.com/Domo1702/frameshift-command-releases/releases/tag/v2.0.0) · [Previous releases](https://github.com/Domo1702/frameshift-command-releases/releases)
+[Release notes and all assets](https://github.com/Domo1702/frameshift-command/releases/tag/v2.0.1) · [Previous releases](https://github.com/Domo1702/frameshift-command/releases)
 
 ## What's new in 2.0
 
@@ -87,8 +89,8 @@ When the connection is ready, Elite Intel voices FrameShift announcements by def
 
 Report reproducible issues with the app version, platform and relevant non-sensitive diagnostic information. Avoid posting private journals, API keys or personal data.
 
-[GitHub releases](https://github.com/Domo1702/frameshift-command-releases/releases) · [Issues](https://github.com/Domo1702/frameshift-command-releases/issues)
+[GitHub releases](https://github.com/Domo1702/frameshift-command/releases) · [Issues](https://github.com/Domo1702/frameshift-command/issues)
 
-Release assets include installers, the Windows detached updater signature, update metadata and SHA-256 checksum lists. This distribution repository is intended for public downloads and documentation.
+Release assets include installers, the Windows detached updater signature, update metadata and SHA-256 checksum lists. This archived repository remains public only to serve the signed 2.0.1 compatibility updater to existing 2.0.0 Windows installations. New stable releases are published in Domo1702/frameshift-command.
 
 FrameShift Command is an independent community companion. Elite Dangerous and associated game assets belong to Frontier Developments. Bundled illustrative artwork does not establish a ship's live paint job or fitted weapons.
